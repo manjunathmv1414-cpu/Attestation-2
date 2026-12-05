@@ -1,9 +1,15 @@
+import heroStudioImg from '../assets/images/hero_attestation_studio_1795778941449.jpg';
+import heroCorridorImg from '../assets/images/hero_global_corridor_1795778944886.jpg';
+import educationalDocsImg from '../assets/images/service_educational_docs_1795778944762.jpg';
+import personalPassportImg from '../assets/images/service_personal_passport_1795778945891.jpg';
+import commercialTradeImg from '../assets/images/service_commercial_trade_1795778947427.jpg';
+
 export const PLATFORM_IMAGES = {
-  heroStudio: '/src/assets/images/hero_attestation_studio_1795778941449.jpg',
-  heroCorridor: '/src/assets/images/hero_global_corridor_1795778944886.jpg',
-  educational: '/src/assets/images/service_educational_docs_1795778944762.jpg',
-  personal: '/src/assets/images/service_personal_passport_1795778945891.jpg',
-  commercial: '/src/assets/images/service_commercial_trade_1795778947427.jpg',
+  heroStudio: heroStudioImg,
+  heroCorridor: heroCorridorImg,
+  educational: educationalDocsImg,
+  personal: personalPassportImg,
+  commercial: commercialTradeImg,
 } as const;
 
 export type ServiceCategoryId = 'educational' | 'personal' | 'commercial' | 'pcc';
