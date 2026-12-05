@@ -1,0 +1,6 @@
+{
+  "name": "ConsularDesk — Embassy Attestation & MEA Apostille Services India",
+  "description": "Professional Embassy Attestation, MEA Apostille, and Certificate Verification Assistance across India for educational, personal, commercial, and PCC documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

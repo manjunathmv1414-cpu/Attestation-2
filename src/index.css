@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-navy: #011627;
+  --color-navy-elevated: #0a243b;
+  --color-navy-border: #17344f;
+  --color-cream: #fdfffc;
+  --color-paper: #f4f7f8;
+  --color-teal: #2ec4b6;
+  --color-teal-dark: #0e7a70;
+  --color-crimson: #e71d36;
+  --color-crimson-hover: #c9142b;
+  --color-amber: #ff9f1c;
+  --color-amber-dark: #a66200;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #011627;
+    background-color: #fdfffc;
+  }
+
+  h1, h2, .font-editorial {
+    text-wrap: balance;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #2ec4b6;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle cinematic Ken Burns motion for Hero multi-scene reel */
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.1) translate3d(-1.5%, -1%, 0);
+  }
+}
+
+.animate-ken-burns {
+  animation: kenBurnsSlow 14s ease-out forwards;
+}
+
+@keyframes dashFlow {
+  0% {
+    stroke-dashoffset: 24;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-dash-flow {
+  animation: dashFlow 1.6s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ken-burns,
+  .animate-dash-flow {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  html {
+    scroll-behavior: auto !important;
+  }
+}
